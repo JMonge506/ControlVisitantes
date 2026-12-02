@@ -1,0 +1,17 @@
+﻿
+# Archivos temporales de Visual Studio
+.vs/
+
+# Archivos generados durante la compilación
+[Bb]in/
+[Oo]bj/
+
+# Configuraciones personales del usuario
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Archivos temporales y caché
+*.cache
+*.tmp
