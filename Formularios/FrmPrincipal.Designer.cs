@@ -33,6 +33,8 @@
             lblUsuario = new Label();
             btnCerrarSesion = new Button();
             btnUsuarios = new Button();
+            btnIngresos = new Button();
+            btnConsultas = new Button();
             SuspendLayout();
             // 
             // lblTitulo
@@ -82,18 +84,38 @@
             // 
             // btnUsuarios
             // 
-            btnUsuarios.Location = new Point(615, 474);
+            btnUsuarios.Location = new Point(344, 167);
             btnUsuarios.Name = "btnUsuarios";
             btnUsuarios.Size = new Size(140, 23);
             btnUsuarios.TabIndex = 4;
             btnUsuarios.Text = "Administrar usuarios";
             btnUsuarios.UseVisualStyleBackColor = true;
             // 
+            // btnIngresos
+            // 
+            btnIngresos.Location = new Point(344, 124);
+            btnIngresos.Name = "btnIngresos";
+            btnIngresos.Size = new Size(140, 23);
+            btnIngresos.TabIndex = 5;
+            btnIngresos.Text = "Registrar ingresos";
+            btnIngresos.UseVisualStyleBackColor = true;
+            // 
+            // btnConsultas
+            // 
+            btnConsultas.Location = new Point(344, 208);
+            btnConsultas.Name = "btnConsultas";
+            btnConsultas.Size = new Size(140, 23);
+            btnConsultas.TabIndex = 6;
+            btnConsultas.Text = "Historial y resumen";
+            btnConsultas.UseVisualStyleBackColor = true;
+            // 
             // FrmPrincipal
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(884, 511);
+            Controls.Add(btnConsultas);
+            Controls.Add(btnIngresos);
             Controls.Add(btnUsuarios);
             Controls.Add(btnCerrarSesion);
             Controls.Add(lblUsuario);
@@ -113,5 +135,7 @@
         private Label lblUsuario;
         private Button btnCerrarSesion;
         private Button btnUsuarios;
+        private Button btnIngresos;
+        private Button btnConsultas;
     }
 }

@@ -20,7 +20,7 @@ namespace ControlVisitantes.Formularios
         }
 
         // Crea la primera cuenta del sistema.
-        private void btnCrearCuenta_Click(object sender, EventArgs e)
+        private void btnCrearCuenta_Click(object? sender, EventArgs e)
         {
             try
             {

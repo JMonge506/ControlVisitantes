@@ -23,6 +23,8 @@ namespace ControlVisitantes.Formularios
             // Asocia los botones con sus respectivos eventos.
             btnCerrarSesion.Click += btnCerrarSesion_Click;
             btnUsuarios.Click += btnUsuarios_Click;
+            btnIngresos.Click += btnIngresos_Click;
+            btnConsultas.Click += btnConsultas_Click;
         }
 
         // Muestra el nombre y usuario de la persona autenticada.
@@ -42,6 +44,26 @@ namespace ControlVisitantes.Formularios
                    new FrmUsuarios(usuarioActual))
             {
                 formularioUsuarios.ShowDialog(this);
+            }
+        }
+
+        // Abre el formulario de registro de ingresos.
+        private void btnIngresos_Click(object sender, EventArgs e)
+        {
+            using (FrmIngresos formularioIngresos =
+                   new FrmIngresos(usuarioActual))
+            {
+                formularioIngresos.ShowDialog(this);
+            }
+        }
+
+        // Abre el formulario de historial y resumen de ingresos.
+        private void btnConsultas_Click(object? sender, EventArgs e)
+        {
+            using (FrmConsultas formularioConsultas =
+                   new FrmConsultas(usuarioActual))
+            {
+                formularioConsultas.ShowDialog(this);
             }
         }
 

@@ -30,7 +30,7 @@ namespace ControlVisitantes.Formularios
         }
 
         // Comprueba las credenciales e inicia la sesión.
-        private void btnIniciarSesion_Click(object sender, EventArgs e)
+        private void btnIniciarSesion_Click(object? sender, EventArgs e)
         {
             // Comprueba que se hayan ingresado los datos.
             if (string.IsNullOrWhiteSpace(txtNombreUsuario.Text) ||
@@ -88,7 +88,7 @@ namespace ControlVisitantes.Formularios
         }
 
         // Cierra la aplicación desde el formulario de inicio de sesión.
-        private void btnSalir_Click(object sender, EventArgs e)
+        private void btnSalir_Click(object? sender, EventArgs e)
         {
             UsuarioAutenticado = null;
 

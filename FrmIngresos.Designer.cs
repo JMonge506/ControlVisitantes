@@ -1,6 +1,6 @@
-﻿namespace ControlVisitantes
+﻿namespace ControlVisitantes.Formularios
 {
-    partial class Form1
+    partial class FrmIngresos
     {
         /// <summary>
         ///  Required designer variable.
@@ -68,7 +68,6 @@
             // 
             cmbTipoVisitante.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbTipoVisitante.FormattingEnabled = true;
-            cmbTipoVisitante.Items.AddRange(new object[] { "Nacional", "Extranjero" });
             cmbTipoVisitante.Location = new Point(33, 88);
             cmbTipoVisitante.Name = "cmbTipoVisitante";
             cmbTipoVisitante.Size = new Size(121, 23);
@@ -108,7 +107,6 @@
             // 
             cmbMetodoPago.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbMetodoPago.FormattingEnabled = true;
-            cmbMetodoPago.Items.AddRange(new object[] { "Efectivo", "SINPE Móvil" });
             cmbMetodoPago.Location = new Point(33, 200);
             cmbMetodoPago.Name = "cmbMetodoPago";
             cmbMetodoPago.Size = new Size(121, 23);
@@ -161,7 +159,7 @@
             btnSalir.UseVisualStyleBackColor = true;
             btnSalir.Click += button1_Click;
             // 
-            // Form1
+            // FrmIngresos
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -179,7 +177,7 @@
             Controls.Add(cmbTipoVisitante);
             Controls.Add(lblTipoVisitante);
             Controls.Add(label1);
-            Name = "Form1";
+            Name = "FrmIngresos";
             Text = "Sistema de Control de Visitantes";
             ((System.ComponentModel.ISupportInitialize)nudCantidad).EndInit();
             ResumeLayout(false);

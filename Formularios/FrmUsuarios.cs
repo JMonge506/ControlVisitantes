@@ -126,7 +126,7 @@ namespace ControlVisitantes.Formularios
         }
 
         // Actualiza el listado de usuarios.
-        private void btnActualizar_Click(object sender, EventArgs e)
+        private void btnActualizar_Click(object? sender, EventArgs e)
         {
             CargarUsuarios();
         }
@@ -143,13 +143,13 @@ namespace ControlVisitantes.Formularios
         }
 
         // Permite activar la cuenta seleccionada.
-        private void btnActivar_Click(object sender, EventArgs e)
+        private void btnActivar_Click(object? sender, EventArgs e)
         {
             CambiarEstadoSeleccionado(true);
         }
 
         // Permite desactivar la cuenta seleccionada.
-        private void btnDesactivar_Click(object sender, EventArgs e)
+        private void btnDesactivar_Click(object? sender, EventArgs e)
         {
             CambiarEstadoSeleccionado(false);
         }
@@ -214,7 +214,7 @@ namespace ControlVisitantes.Formularios
         }
 
         // Registra un nuevo usuario desde el formulario.
-        private void btnCrearUsuario_Click(object sender, EventArgs e)
+        private void btnCrearUsuario_Click(object? sender, EventArgs e)
         {
             try
             {
@@ -255,7 +255,7 @@ namespace ControlVisitantes.Formularios
         }
 
         // Cierra el formulario de administración de usuarios.
-        private void btnCerrar_Click(object sender, EventArgs e)
+        private void btnCerrar_Click(object? sender, EventArgs e)
         {
             Close();
         }
