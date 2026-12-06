@@ -126,6 +126,7 @@
             Controls.Add(lblSubtitulo);
             Controls.Add(lblTitulo);
             Name = "FrmLogin";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "FrmLogin";
             ResumeLayout(false);
             PerformLayout();

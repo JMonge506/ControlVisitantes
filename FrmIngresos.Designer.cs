@@ -178,6 +178,7 @@
             Controls.Add(lblTipoVisitante);
             Controls.Add(label1);
             Name = "FrmIngresos";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Sistema de Control de Visitantes";
             ((System.ComponentModel.ISupportInitialize)nudCantidad).EndInit();
             ResumeLayout(false);

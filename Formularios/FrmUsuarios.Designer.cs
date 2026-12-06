@@ -209,6 +209,7 @@
             Controls.Add(dgvUsuarios);
             Controls.Add(lblTitulo);
             Name = "FrmUsuarios";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "FrmUsuarios";
             ((System.ComponentModel.ISupportInitialize)dgvUsuarios).EndInit();
             grpRegistrarUsuario.ResumeLayout(false);
